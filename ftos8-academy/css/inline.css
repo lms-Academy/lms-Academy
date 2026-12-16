@@ -67,7 +67,7 @@ General
   opacity: 0.25;
   pointer-events: none;
   z-index: 0;
-  background-image: url(https://robertipsihi.github.io/docebo/ftos8-academy/icons_64px_animation_AI.svg);
+  background-image: url(https://lms-academy.github.io/lms-Academy/ftos8-academy/icons_64px_animation_AI.svg);
   background-size: 64px 64px;
   background-repeat: repeat;
   background-position: top center;
@@ -102,7 +102,7 @@ General
   width: 216px;
   height: 320px;
   z-index: 3;
-  background-image: url("https://robertipsihi.github.io/docebo/ftos8-academy/stock_support.jpg");
+  background-image: url("https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_support.jpg");
 }
 
 .ftos8-i-glass-top {
@@ -119,7 +119,7 @@ right: 0;
   width: 216px;
   height: 320px;
   z-index: 3;
-  background-image: url("https://robertipsihi.github.io/docebo/ftos8-academy/stock_technical.jpg");
+  background-image: url("https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_technical.jpg");
   
 }
 
@@ -390,25 +390,25 @@ right: 0;
 
 /* Learning paths hero background */
 .ftos8-i-lp-hero-bg {
-  background-image: url(https://robertipsihi.github.io/docebo/ftos8-academy/stock_learning-paths.jpg);
+  background-image: url(https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_learning-paths.jpg);
 }
 
 /* Certification hero background */
 .ftos8-i-cert-hero-bg {
-  background-image: url(https://robertipsihi.github.io/docebo/ftos8-academy/stock_certification.jpg);
+  background-image: url(https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_certification.jpg);
 }
 
 /* Learning paths card backgrounds */
 .ftos8-i-lp-card-business-bg {
-  background-image: url(https://robertipsihi.github.io/docebo/ftos8-academy/stock_support.jpg);
+  background-image: url(https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_support.jpg);
 }
 
 .ftos8-i-lp-card-technical-bg {
-  background-image: url(https://robertipsihi.github.io/docebo/ftos8-academy/stock_technical.jpg);
+  background-image: url(https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_technical.jpg);
 }
 
 .ftos8-i-lp-card-sales-bg {
-  background-image: url(https://robertipsihi.github.io/docebo/ftos8-academy/stock_support.jpg);
+  background-image: url(https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_support.jpg);
 }
 
 /* Certification page */
@@ -423,7 +423,7 @@ right: 0;
 }
 
 .ftos8-i-cert-faq-card-bg {
-  background-image: url(https://robertipsihi.github.io/docebo/ftos8-academy/stock_support-2.jpg);
+  background-image: url(https://lms-academy.github.io/lms-Academy/ftos8-academy/stock_support-2.jpg);
 }
 
 .ftos8-avatar-initials {
